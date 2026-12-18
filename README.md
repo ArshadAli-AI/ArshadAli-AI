@@ -24,6 +24,9 @@
 ### Industrial site Wi-Fi network
 I set up and run the wireless network for a remote industrial site: MikroTik routers and TP-Link access points, a separate VLAN for each group of users, bandwidth shaping so voice calls stay clear, failover between internet links, and automatic alerts when a link goes down.
 
+### Mountain-top microwave relay
+When a windstorm brought down the only communications tower at a remote site I support, the site lost its data and voice links. Instead of waiting for a new tower, we used the natural height of a nearby mountain as the relay point. I helped plan and build it: a long-range point-to-point microwave link to the mountain, a shorter link down to the site, light masts fixed to the rock, and solar power. It brought the site back online and taught me a lot about designing resilient networks for industrial plants.
+
 ### OT home lab (planned)
 A small lab to practise ICS security safely, built from a Raspberry Pi and a Yokogawa CENTUM VP practice VM. I plan to use it to try network segmentation and traffic monitoring along IEC 62443 lines, and I'll post notes here as I build it.
 
