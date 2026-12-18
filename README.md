@@ -1,22 +1,32 @@
-# Arshad Ali
+<h1 align="center">Arshad Ali</h1>
+<h3 align="center">Instrument technician with 25+ years in oil and gas, moving into OT/ICS security</h3>
 
-Instrument technician with 25+ years in oil and gas, now moving into OT/ICS security.
+<p align="center">
+  <a href="mailto:Arshad.Ali@Technologist.com"><img src="https://img.shields.io/badge/Email-Arshad.Ali%40Technologist.com-D14836?style=flat&logo=maildotru&logoColor=white" alt="Email"></a>
+</p>
 
-## What I work with
-- Field instrumentation: gas metering, compression, processing and wellhead control
-- Control systems: Yokogawa CENTUM VP (trained), Emerson 700XA gas chromatographs
-- Networks: MikroTik RouterOS, Wi-Fi for an industrial site, monitoring and failover
+## About me
+- I maintain field instrumentation for gas metering, compression, processing and wellhead control.
+- I run the MikroTik network and Wi-Fi for an industrial site.
+- I'm studying ICS security: CISA ICS training now, and the ISA/IEC 62443 Fundamentals exam planned for early 2027.
+
+## Tools I've used
+<p>
+  <img src="https://img.shields.io/badge/MikroTik-RouterOS-293239?style=flat&logo=mikrotik&logoColor=white" alt="MikroTik RouterOS">
+  <img src="https://img.shields.io/badge/TP--Link-Access%20points-4ACBD6?style=flat&logo=tplink&logoColor=white" alt="TP-Link access points">
+  <img src="https://img.shields.io/badge/Yokogawa-CENTUM%20VP%20DCS-0047AB?style=flat" alt="Yokogawa CENTUM VP DCS">
+  <img src="https://img.shields.io/badge/Emerson-700XA%20gas%20chromatograph-00573F?style=flat" alt="Emerson 700XA gas chromatograph">
+</p>
+
+## Projects
+
+### Industrial site Wi-Fi network
+I set up and run the wireless network for a remote industrial site: MikroTik routers and TP-Link access points, a separate VLAN for each group of users, bandwidth shaping so voice calls stay clear, failover between internet links, and automatic alerts when a link goes down.
+
+### OT home lab (planned)
+A small lab to practise ICS security safely, built from a Raspberry Pi and a Yokogawa CENTUM VP practice VM. I plan to use it to try network segmentation and traffic monitoring along IEC 62443 lines, and I'll post notes here as I build it.
 
 ## What I'm learning
 - CISA ICS cybersecurity training (in progress)
 - ISA/IEC 62443 Cybersecurity Fundamentals Specialist (exam planned for early 2027)
 - Next: Fortinet NSE and PKCERT incident response courses
-
-## What you'll find here
-- RouterOS scripts and notes, with all site details removed
-- Notes from my OT home lab as I build it (Raspberry Pi, a CENTUM VP practice VM)
-- Study notes for ICS security and IEC 62443
-
-## Contact
-- Email: Arshad.Ali@Technologist.com
-- Kaggle: [arshadmaly](https://www.kaggle.com/arshadmaly)
