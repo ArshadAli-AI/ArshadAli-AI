@@ -2,6 +2,7 @@
 <h3 align="center">Instrument technician with 25+ years in oil and gas, moving into OT/ICS security</h3>
 
 <p align="center">
+  <a href="https://www.linkedin.com/in/arshad-instrument"><img src="https://img.shields.io/badge/LinkedIn-arshad--instrument-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:Arshad.Ali@Technologist.com"><img src="https://img.shields.io/badge/Email-Arshad.Ali%40Technologist.com-D14836?style=flat&logo=maildotru&logoColor=white" alt="Email"></a>
 </p>
 
