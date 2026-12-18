@@ -1,16 +1,22 @@
-## Hi there 👋
+# Arshad Ali
 
-<!--
-**ArshadAli-AI/ArshadAli-AI** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Instrument technician with 25+ years in oil and gas, now moving into OT/ICS security.
 
-Here are some ideas to get you started:
+## What I work with
+- Field instrumentation: gas metering, compression, processing and wellhead control
+- Control systems: Yokogawa CENTUM VP (trained), Emerson 700XA gas chromatographs
+- Networks: MikroTik RouterOS, Wi-Fi for an industrial site, monitoring and failover
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I'm learning
+- CISA ICS cybersecurity training (in progress)
+- ISA/IEC 62443 Cybersecurity Fundamentals Specialist (exam planned for early 2027)
+- Next: Fortinet NSE and PKCERT incident response courses
+
+## What you'll find here
+- RouterOS scripts and notes, with all site details removed
+- Notes from my OT home lab as I build it (Raspberry Pi, a CENTUM VP practice VM)
+- Study notes for ICS security and IEC 62443
+
+## Contact
+- Email: Arshad.Ali@Technologist.com
+- Kaggle: [arshadmaly](https://www.kaggle.com/arshadmaly)
